@@ -1,168 +1,53 @@
 ---
-slug: plexripper
-name: PlexRipper
+slug: reaparr
+name: Reaparr
 description: |
-  PlexRipper is a cross-platform Plex media downloader that seamlessly adds media from other Plex servers to your own. It provides intelligent media transfer capabilities with advanced downloading, organization, and library integration features.
+  Reaparr is a self-hosted Plex media downloader. Browse movies, TV shows, music, and photos from Plex servers you can access, then download selected items to your devices.
 category: media-management
-tags: [plex, media-downloader, cross-platform, server-transfer, library-sync, automation]
-github: PlexRipper/PlexRipper
+tags: [plex, media-downloader, cross-platform, sonarr, radarr, docker]
+github: Reaparr/Reaparr
 urls:
-  website: https://www.plexripper.rocks/
-alternatives:
-  selfHosted: [plex-sync, media-sync-tools, rsync-scripts]
-  nonSelfHosted: [plex-cloud-sync, dropbox-sync]
+  website: https://www.reaparr.rocks/
 deployment:
   difficulty: "Medium"
-  justification: "Complex application requiring configuration of multiple Plex servers, authentication, and network access. Docker deployment available."
+  justification: "Connect your Plex accounts and choose where downloads are saved. Available as desktop software or Docker for home servers and NAS devices."
 pricingModel: Free
 hostingType: Self-Hosted
+logo: https://raw.githubusercontent.com/Reaparr/Reaparr/refs/heads/dev/export/reaparr/logo/reaparr-full.svg
 
 featureGroups:
-  - name: Core
+  - name: Media library
     features:
-      - name: Focus
-        value: Cross-platform Plex media downloading and server synchronization
-      - name: Target Use Case
-        value: Media transfer between Plex servers and library consolidation
-      - name: Architecture
-        value: Plex API + Media transfer + Library sync + Download management
-  - name: Plex Integration
+      - name: Supported media
+        value: Movies, TV shows, music, and photos
+      - name: Library browsing
+        value: Poster and table views with filtering and sorting
+      - name: Download destinations
+        value: Choose destination folders per item
+  - name: Plex integration
     features:
-      - name: Multi-Server Support
-      - name: Plex Authentication
-      - name: Library Access
-      - name: Metadata Sync
-      - name: Server Discovery
-  - name: Download Features
+      - name: Multiple accounts and servers
+      - name: Accessible Plex libraries
+  - name: Downloads
     features:
-      - name: Media Downloading
-      - name: Quality Selection
-      - name: Batch Processing
-      - name: Resume Support
-      - name: Progress Tracking
-  - name: Library Management
+      - name: Parallel downloads
+      - name: Resumable downloads
+  - name: Integrations
     features:
-      - name: Library Synchronization
-      - name: Media Organization
-      - name: Metadata Preservation
-      - name: File Naming
-      - name: Directory Structure
-  - name: Transfer Control
-    features:
-      - name: Download Queue
-      - name: Priority Management
-      - name: Bandwidth Control
-      - name: Concurrent Downloads
-      - name: Schedule Management
-  - name: Interface
-    features:
-      - name: Web Interface
-      - name: Server Browser
-      - name: Media Selection
-      - name: Download Monitor
-      - name: Configuration Panel
-  - name: Advanced Features
-    features:
-      - name: Selective Sync
-      - name: Filter Options
-      - name: Custom Rules
-      - name: Error Handling
-      - name: Notification System
+      - name: Sonarr media source and download client
+      - name: Radarr media source and download client
 ---
-
-PlexRipper is a sophisticated cross-platform tool designed specifically for transferring media content between Plex servers. It enables users to seamlessly download and synchronize media from multiple Plex servers, providing a comprehensive solution for media consolidation, backup, and library management across different Plex environments.
-
-## Key Features
-
-- **Comprehensive Plex Server Integration**:
-
-  - Multi-server support for complex Plex environments
-  - Secure Plex authentication and authorization
-  - Full library access and browsing capabilities
-  - Metadata synchronization and preservation
-  - Automatic server discovery and connection
-  - Cross-platform Plex server compatibility
-
-- **Advanced Media Downloading**:
-
-  - High-quality media downloading with format preservation
-  - Quality selection and preference management
-  - Batch processing for multiple items and libraries
-  - Resume support for interrupted downloads
-  - Real-time progress tracking and monitoring
-  - Intelligent error handling and retry mechanisms
-
-- **Sophisticated Library Management**:
-
-  - Complete library synchronization between servers
-  - Systematic media organization and structure
-  - Metadata preservation and enhancement
-  - Customizable file naming patterns and conventions
-  - Intelligent directory structure organization
-  - Duplicate detection and handling
-
-- **Intelligent Transfer Control**:
-
-  - Advanced download queue management and prioritization
-  - Priority-based transfer scheduling and execution
-  - Bandwidth control and optimization
-  - Concurrent download management and limiting
-  - Schedule management for automated transfers
-  - Resource usage monitoring and optimization
-
-- **Modern Web Interface**:
-
-  - Intuitive web-based interface for all operations
-  - Comprehensive server browser and navigation
-  - Advanced media selection and filtering
-  - Real-time download monitoring and control
-  - User-friendly configuration panel and settings
-  - Responsive design for mobile and desktop access
-
-- **Advanced Configuration and Automation**:
-
-  - Selective synchronization with custom criteria
-  - Advanced filtering options and rules
-  - Custom transfer rules and automation
-  - Comprehensive error handling and logging
-  - Notification system for transfer events
-  - Performance tuning and optimization options
-
-- **Self-Hosting Benefits**:
-  - Complete control over media transfer and synchronization
-  - Privacy protection for server access and content
-  - Custom configuration for specific transfer requirements
-  - Integration with existing Plex infrastructure
-  - No dependency on external sync services
-  - Enhanced security for private media libraries
 
 ## Technical Specifications
 
 - **License**: GPL-3.0
-- **Deployment**: Docker containers, native applications
-- **Platforms**: Cross-platform (Linux, macOS, Windows)
-- **Requirements**: Docker, Plex server access
-- **Backend**: .NET/C#
-- **Architecture**: Multi-platform application with web interface
+- **Deployment**: Desktop applications or Docker
+- **Platforms**: Windows, Linux, and macOS
+- **Requirements**: Access to Plex servers and Docker for container deployment
 
 ## Use Cases
 
-- **Media Backup**: Creating backups of Plex media libraries
-- **Library Consolidation**: Merging multiple Plex libraries into one
-- **Server Migration**: Moving media between different Plex servers
-- **Content Sharing**: Sharing content between family or friend Plex servers
-- **Archive Building**: Building comprehensive media archives
-- **Distributed Libraries**: Managing media across multiple locations
+- Browse and download selected movies, TV shows, music, and photos from Plex libraries you can access.
+- Use Plex libraries as a media source with Sonarr and Radarr.
 
-## Unique Advantages
-
-- **Plex-Specific**: Purpose-built for Plex server integration and compatibility
-- **Cross-Platform**: Support for multiple operating systems and architectures
-- **Server-to-Server**: Direct server transfer without intermediate storage
-- **Metadata Preservation**: Complete metadata and organization retention
-- **Quality Control**: Advanced quality selection and format preservation
-- **Open Source**: GPL-3.0 licensed, transparent and customizable
-
-⚠️ **Note**: This application requires access to Plex servers and proper authentication. Users should ensure compliance with content licensing and server access permissions.
-
-Based on the [PlexRipper GitHub repository](https://github.com/PlexRipper/PlexRipper), this tool provides users with a specialized Plex media transfer solution that excels in server-to-server synchronization and library management, making it ideal for Plex administrators, media enthusiasts, and organizations who need reliable, efficient media transfer capabilities between Plex environments.
+See the [Reaparr website](https://www.reaparr.rocks/) and [documentation](https://www.reaparr.rocks/docs/) for details.
